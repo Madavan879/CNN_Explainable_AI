@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+dataset/
+test_images/
+outputs/
+
+*.h5
+*.keras
